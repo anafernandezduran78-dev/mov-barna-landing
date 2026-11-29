@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- ESBORRANY: domini provisional https://cbgrupbarna.com/mov/ — canviar pel definitiu abans de publicar -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://cbgrupbarna.com/mov/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://cbgrupbarna.com/mov/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cbgrupbarna.com/mov/?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cbgrupbarna.com/mov/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://cbgrupbarna.com/mov/?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://cbgrupbarna.com/mov/?lang=it"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://cbgrupbarna.com/mov/?lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cbgrupbarna.com/mov/"/>
+  </url>
+  <url>
+    <loc>https://cbgrupbarna.com/mov/?lang=es</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://cbgrupbarna.com/mov/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cbgrupbarna.com/mov/?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cbgrupbarna.com/mov/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://cbgrupbarna.com/mov/?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://cbgrupbarna.com/mov/?lang=it"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://cbgrupbarna.com/mov/?lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cbgrupbarna.com/mov/"/>
+  </url>
+  <url>
+    <loc>https://cbgrupbarna.com/mov/?lang=en</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://cbgrupbarna.com/mov/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cbgrupbarna.com/mov/?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cbgrupbarna.com/mov/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://cbgrupbarna.com/mov/?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://cbgrupbarna.com/mov/?lang=it"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://cbgrupbarna.com/mov/?lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cbgrupbarna.com/mov/"/>
+  </url>
+  <url>
+    <loc>https://cbgrupbarna.com/mov/?lang=fr</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://cbgrupbarna.com/mov/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cbgrupbarna.com/mov/?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cbgrupbarna.com/mov/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://cbgrupbarna.com/mov/?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://cbgrupbarna.com/mov/?lang=it"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://cbgrupbarna.com/mov/?lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cbgrupbarna.com/mov/"/>
+  </url>
+  <url>
+    <loc>https://cbgrupbarna.com/mov/?lang=it</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://cbgrupbarna.com/mov/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cbgrupbarna.com/mov/?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cbgrupbarna.com/mov/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://cbgrupbarna.com/mov/?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://cbgrupbarna.com/mov/?lang=it"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://cbgrupbarna.com/mov/?lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cbgrupbarna.com/mov/"/>
+  </url>
+  <url>
+    <loc>https://cbgrupbarna.com/mov/?lang=ru</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://cbgrupbarna.com/mov/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cbgrupbarna.com/mov/?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cbgrupbarna.com/mov/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://cbgrupbarna.com/mov/?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://cbgrupbarna.com/mov/?lang=it"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://cbgrupbarna.com/mov/?lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cbgrupbarna.com/mov/"/>
+  </url>
+</urlset>
