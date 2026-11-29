@@ -545,7 +545,7 @@ window.FAQ = {
     { q: "Quant costen les classes en grup?", a: "Una classe solta costa 20 € i el pack de 10 classes, 160 €. Els bons mensuals van de 70 € (6 classes) a 135 € (il·limitat)." },
     { q: "Cal ser soci del Barna per entrenar a MOV?", a: "No. MOV és obert a tothom.", p: "L’avantatge Barna és per a famílies i jugadors/es vinculats al club." },
     { q: "MOV ofereix nutrició?", a: "Sí. Té plans de nutrició des de 80 € el primer mes, que es poden combinar amb l’entrenament." },
-    { q: "Com reservo una classe?", a: "Amb el formulari d’aquesta pàgina, per WhatsApp al 632 12 68 07 o des de l’app de MOV." }
+    { q: "Com reservo una classe?", a: "Amb el formulari d’aquesta pàgina, per WhatsApp al 698 42 51 53 o des de l’app de MOV." }
   ],
   es: [
     { q: "¿Qué es MOV Centre d’Entrenament?", a: "Un centro de entrenamiento en el Poblenou (Barcelona) especializado en fuerza y movilidad: clases en grupos reducidos, entrenamiento personal y nutrición. Tiene una valoración de 4,9★ en Google (99 reseñas, noviembre de 2026) y es partner oficial del CB Grup Barna." },
@@ -557,7 +557,7 @@ window.FAQ = {
     { q: "¿Cuánto cuestan las clases en grupo?", a: "Una clase suelta cuesta 20 € y el pack de 10 clases, 160 €. Los bonos mensuales van de 70 € (6 clases) a 135 € (ilimitado)." },
     { q: "¿Hay que ser socio del Barna para entrenar en MOV?", a: "No. MOV está abierto a todo el mundo.", p: "La ventaja Barna es para familias y jugadores/as vinculados al club." },
     { q: "¿MOV ofrece nutrición?", a: "Sí. Tiene planes de nutrición desde 80 € el primer mes, que se pueden combinar con el entrenamiento." },
-    { q: "¿Cómo reservo una clase?", a: "Con el formulario de esta página, por WhatsApp al 632 12 68 07 o desde la app de MOV." }
+    { q: "¿Cómo reservo una clase?", a: "Con el formulario de esta página, por WhatsApp al 698 42 51 53 o desde la app de MOV." }
   ],
   en: [
     { q: "What is MOV Centre d’Entrenament?", a: "A training centre in Poblenou (Barcelona) specialising in strength and mobility: small-group classes, personal training and nutrition. It is rated 4.9★ on Google (99 reviews, November 2026) and is an official partner of CB Grup Barna." },
@@ -569,7 +569,7 @@ window.FAQ = {
     { q: "How much are group classes?", a: "A single class costs €20 and a 10-class pack €160. Monthly passes range from €70 (6 classes) to €135 (unlimited)." },
     { q: "Do I need to be a Barna member to train at MOV?", a: "No. MOV is open to everyone.", p: "The Barna benefit is for families and players linked to the club." },
     { q: "Does MOV offer nutrition?", a: "Yes. Nutrition plans start at €80 for the first month and can be combined with training." },
-    { q: "How do I book a class?", a: "With the form on this page, on WhatsApp at +34 632 12 68 07 or through the MOV app." }
+    { q: "How do I book a class?", a: "With the form on this page, on WhatsApp at +34 698 42 51 53 or through the MOV app." }
   ],
   fr: [
     { q: "Qu’est-ce que MOV Centre d’Entrenament ?", a: "Un centre d’entraînement à Poblenou (Barcelone) spécialisé en force et mobilité : cours en petits groupes, coaching personnel et nutrition. Il est noté 4,9★ sur Google (99 avis, novembre 2026) et est partenaire officiel du CB Grup Barna." },
@@ -581,7 +581,7 @@ window.FAQ = {
     { q: "Combien coûtent les cours collectifs ?", a: "Un cours à l’unité coûte 20 € et le pack de 10 cours 160 €. Les abonnements mensuels vont de 70 € (6 cours) à 135 € (illimité)." },
     { q: "Faut-il être membre du Barna pour s’entraîner chez MOV ?", a: "Non. MOV est ouvert à tous.", p: "L’avantage Barna est réservé aux familles et aux joueurs liés au club." },
     { q: "MOV propose-t-il de la nutrition ?", a: "Oui. Des plans de nutrition dès 80 € le premier mois, combinables avec l’entraînement." },
-    { q: "Comment réserver un cours ?", a: "Avec le formulaire de cette page, sur WhatsApp au +34 632 12 68 07 ou depuis l’appli MOV." }
+    { q: "Comment réserver un cours ?", a: "Avec le formulaire de cette page, sur WhatsApp au +34 698 42 51 53 ou depuis l’appli MOV." }
   ],
   it: [
     { q: "Cos’è MOV Centre d’Entrenament?", a: "Un centro di allenamento a Poblenou (Barcellona) specializzato in forza e mobilità: lezioni in piccoli gruppi, personal training e nutrizione. Ha una valutazione di 4,9★ su Google (99 recensioni, novembre 2026) ed è partner ufficiale del CB Grup Barna." },
@@ -593,7 +593,7 @@ window.FAQ = {
     { q: "Quanto costano le lezioni di gruppo?", a: "Una lezione singola costa 20 € e il pacchetto da 10 lezioni 160 €. Gli abbonamenti mensili vanno da 70 € (6 lezioni) a 135 € (illimitato)." },
     { q: "Bisogna essere soci del Barna per allenarsi da MOV?", a: "No. MOV è aperto a tutti.", p: "Il vantaggio Barna è per famiglie e giocatori legati al club." },
     { q: "MOV offre nutrizione?", a: "Sì. Piani nutrizionali da 80 € il primo mese, abbinabili all’allenamento." },
-    { q: "Come prenoto una lezione?", a: "Con il modulo di questa pagina, su WhatsApp al +34 632 12 68 07 o dall’app di MOV." }
+    { q: "Come prenoto una lezione?", a: "Con il modulo di questa pagina, su WhatsApp al +34 698 42 51 53 o dall’app di MOV." }
   ],
   ru: [
     { q: "Что такое MOV Centre d’Entrenament?", a: "Тренировочный центр в Поблену (Барселона), специализирующийся на силе и мобильности: занятия в мини-группах, персональные тренировки и питание. Оценка 4,9★ в Google (99 отзывов, ноябрь 2026 г.); официальный партнёр CB Grup Barna." },
@@ -605,6 +605,6 @@ window.FAQ = {
     { q: "Сколько стоят групповые занятия?", a: "Разовое занятие — 20 €, пакет из 10 занятий — 160 €. Месячные абонементы — от 70 € (6 занятий) до 135 € (безлимит)." },
     { q: "Нужно ли быть членом Barna, чтобы тренироваться в MOV?", a: "Нет. MOV открыт для всех.", p: "Преимущество Barna — для семей и игроков, связанных с клубом." },
     { q: "Есть ли в MOV программы питания?", a: "Да. Программы питания от 80 € за первый месяц, их можно совмещать с тренировками." },
-    { q: "Как записаться на занятие?", a: "Через форму на этой странице, в WhatsApp по номеру +34 632 12 68 07 или в приложении MOV." }
+    { q: "Как записаться на занятие?", a: "Через форму на этой странице, в WhatsApp по номеру +34 698 42 51 53 или в приложении MOV." }
   ]
 };
