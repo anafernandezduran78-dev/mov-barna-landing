@@ -46,6 +46,9 @@
     ['og:title', 'twitter:title'].forEach(function (p) { var m = $('meta[property="' + p + '"],meta[name="' + p + '"]'); if (m) m.setAttribute('content', t('title')); });
     ['og:description', 'twitter:description'].forEach(function (p) { var m = $('meta[property="' + p + '"],meta[name="' + p + '"]'); if (m) m.setAttribute('content', t('desc')); });
     $('meta[property="og:locale"]').setAttribute('content', window.LOCALES[lang]);
+    // canonical i og:url autoreferents per idioma (iguals que els hreflang)
+    var hrefFor = function (l) { var a = $('link[rel="alternate"][hreflang="' + l + '"]'); return a ? a.getAttribute('href') : null; };
+    var selfUrl = hrefFor(lang); if (selfUrl) { $('#canonical').setAttribute('href', selfUrl); $('#og-url').setAttribute('content', selfUrl); }
     $('#stamp-text').textContent = V.exclusivo ? t('stampExcl') : t('stampBasic');
     $('#foot-partner').textContent = V.exclusivo ? t('footExcl') : t('footBasic');
     var at = $('[data-i18n="auto_tr"]'); if (at) at.hidden = (lang === 'ca' || lang === 'es');
@@ -122,8 +125,10 @@
       var biz = data['@graph'][0], faq = data['@graph'][1];
       var ok = V.aprovada && !isExpired();
       faq.inLanguage = lang;
-      faq.mainEntity = FAQ[lang].filter(function (f) { return ok || !f.offer; }).map(function (f) {
-        var a = (f.a + (ok && f.p ? ' ' + f.p : '')).trim();
+      var showOffer = !isExpired();
+      faq.mainEntity = FAQ[lang].filter(function (f) { return showOffer || !f.offer; }).map(function (f) {
+        var pPart = f.p && showOffer ? ' ' + f.p + (ok ? '' : ' (' + tr('pend') + ')') : '';
+        var a = (f.a + pPart).trim();
         return { '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: a } };
       });
       if (ok) {
@@ -149,6 +154,16 @@
       box.querySelector('span').textContent = open ? t('openNow') : t('closedNow');
     } catch (e) { box.hidden = true; }
   }
+
+  /* ---------- Mapa sota demanda (no es carrega Google fins que es demana) ---------- */
+  $('#load-map').addEventListener('click', function () {
+    var f = document.createElement('iframe');
+    f.src = 'https://maps.google.com/maps?q=41.4038917,2.2106427&z=16&output=embed';
+    f.title = lang === 'ca' ? 'Mapa: MOV Centre d\u2019Entrenament, Pg. del Taulat 235' : I18N[lang].map_title;
+    f.setAttribute('referrerpolicy', 'no-referrer-when-downgrade');
+    f.setAttribute('allowfullscreen', '');
+    $('#map').innerHTML = ''; $('#map').appendChild(f);
+  });
 
   /* ---------- Copiar codi ---------- */
   $('#copy-code').addEventListener('click', function () {

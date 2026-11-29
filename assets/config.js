@@ -14,7 +14,7 @@
    Cap preu, % ni codi és definitiu fins que Ana (i MOV) ho aprovin.
    Quan estigui aprovat: `aprovada: true` → les etiquetes "pendent"
    desapareixen i l'oferta entra al JSON-LD.
-   NO posar aquí l'aportació econòmica del club a MOV (dada interna).
+   Aquí només hi van condicions públiques de l'avantatge (res de dades internes).
    --------------------------------------------------------------------- */
 window.VENTAJA = {
   aprovada: false,          // <- true quan Ana + MOV confirmin condicions

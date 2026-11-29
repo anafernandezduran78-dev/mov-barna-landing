@@ -324,3 +324,25 @@ html[lang="ru"] h1,html[lang="ru"] h2,html[lang="ru"] h3{hyphens:auto}
 }
 @media (min-width:1300px){.hero-card{margin-left:calc((100vw - var(--max))/2 + var(--gut))}}
 @media (min-width:900px){.hero h1{font-size:clamp(56px,6vw,88px)}html[lang="ru"] .hero h1{font-size:clamp(40px,4.6vw,66px)}}
+
+/* ===================== QA 29/11 ===================== */
+/* Contrast ≥ 4,5:1 en text petit: vermell fosc per a eyebrows i notes */
+:root{--red-text:#B3141A}
+.eyebrow{color:var(--red-text)}
+.small-note{color:#4F535A}
+.proof .eyebrow{color:#FF6B70}
+.proof .small-note{color:#D2D5DA!important}
+.webbtn small{opacity:1;color:#fff}
+.stat .lbl{color:#D2D5DA}
+/* Objectius tàctils ≥ 44 px a mòbil */
+.small-note a,.check a,.sheet dd a,.form-foot a{display:inline-flex;align-items:center;min-height:44px;padding:0 4px;margin:0 -4px}
+.check{align-items:center}
+.check input{width:24px;height:24px;margin:0}
+.check{position:relative;padding:4px 0}
+.opt span{min-height:44px}
+.lang-sel select{min-height:44px}
+/* Mapa sota demanda */
+.map-facade{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:18px;text-align:center;background:repeating-linear-gradient(0deg,transparent 0 38px,rgba(10,10,12,.06) 38px 40px),repeating-linear-gradient(90deg,transparent 0 38px,rgba(10,10,12,.06) 38px 40px),var(--bone)}
+.map-pin{width:42px;height:42px;color:var(--red)}
+.map-addr{margin:0;font-weight:700}
+.map-note{margin:0;font-size:13px;color:#4F535A;max-width:36ch}
