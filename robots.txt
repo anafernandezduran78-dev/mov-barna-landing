@@ -1,6 +1,6 @@
 # robots.txt — Landing MOV × CB Grup Barna (ESBORRANY)
-# ATENCIÓ: avui apunta al domini provisional https://cbgrupbarna.com/mov/ (encara no existeix).
-# Només té efecte a l'arrel del domini final; a GitHub Pages (subruta) s'ignora.
+# ATENCIÓ: domini definitiu previst https://partners.cbgrupbarna.info/mov/ (pendent de connectar).
+# Només té efecte a l arrel del domini final.
 # Bots de cerca i d'IA permesos explícitament (GEO).
 
 User-agent: GPTBot
@@ -45,4 +45,4 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://cbgrupbarna.com/mov/sitemap.xml
+Sitemap: https://partners.cbgrupbarna.info/mov/sitemap.xml
