@@ -43,4 +43,4 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://partners.cbgrupbarna.info/sitemap.xml
+Sitemap: https://partners.cbgrupbarna.com/sitemap.xml

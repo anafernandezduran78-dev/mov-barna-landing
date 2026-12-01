@@ -23,7 +23,7 @@ Status: DRAFT (not yet published). Barna benefits are a proposal pending confirm
 - Code: BARNA-MOV (pending approval)
 
 ## Pages
-- [Landing (Catalan, default)](https://partners.cbgrupbarna.info/)
-- [Español](https://partners.cbgrupbarna.info/?lang=es) · [English](https://partners.cbgrupbarna.info/?lang=en) · [Français](https://partners.cbgrupbarna.info/?lang=fr) · [Italiano](https://partners.cbgrupbarna.info/?lang=it) · [Русский](https://partners.cbgrupbarna.info/?lang=ru)
+- [Landing (Catalan, default)](https://partners.cbgrupbarna.com/)
+- [Español](https://partners.cbgrupbarna.com/?lang=es) · [English](https://partners.cbgrupbarna.com/?lang=en) · [Français](https://partners.cbgrupbarna.com/?lang=fr) · [Italiano](https://partners.cbgrupbarna.com/?lang=it) · [Русский](https://partners.cbgrupbarna.com/?lang=ru)
 - [MOV website](https://www.movbcn.com/es) · [Timetable](https://www.movbcn.com/es/pages/timetable)
-- [CB Grup Barna](https://partners.cbgrupbarna.info/)
+- [CB Grup Barna](https://partners.cbgrupbarna.com/)
