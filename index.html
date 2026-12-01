@@ -54,6 +54,15 @@ h1 em{font-style:normal;color:var(--red)}
 .btn{display:inline-block;margin-top:8px;background:var(--red);color:#fff;text-decoration:none;font-weight:800;padding:14px 20px;border-radius:999px;align-self:flex-start;min-height:44px}
 .btn.ghost{background:transparent;color:var(--ink);border:2px solid var(--ink)}
 .soon{color:var(--grey);font-size:14px}
+.logos{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));margin:32px 0}
+.logo-card{display:flex;flex-direction:column;align-items:center;gap:10px;padding:24px 16px;border:1px solid #e5e5e8;border-radius:16px;background:#fff;text-decoration:none;color:var(--ink);text-align:center;transition:box-shadow .2s,border-color .2s;min-height:44px}
+.logo-card:hover,.logo-card:focus-visible{border-color:var(--red);box-shadow:0 6px 20px rgba(227,30,36,.12)}
+.logo-card img{width:160px;height:160px;object-fit:contain}
+.logo-card .name{font-weight:800;font-size:16px}
+.logo-card .badge{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--red)}
+.logo-card.add{border-style:dashed;color:var(--grey)}
+.logo-card.add .plus{font-family:"Bebas Neue",sans-serif;font-size:64px;line-height:1;color:var(--grey)}
+.logo-card.add .badge{color:var(--grey)}
 .esp{margin:40px 0 8px;padding-top:24px;border-top:1px solid #eee;color:#2b2e33}
 .esp h3{font-family:"Bebas Neue",sans-serif;font-weight:400;font-size:28px;margin:0 0 8px}
 footer{padding:28px 0 40px;color:var(--grey);font-size:14px;border-top:1px solid #eee;margin-top:40px}
@@ -72,20 +81,17 @@ footer{padding:28px 0 40px;color:var(--grey);font-size:14px;border-top:1px solid
     <p class="lead">Benvinguts al portal de partners del Club Bàsquet Grup Barna, des de 1965 al Clot. Aquí trobaràs les marques que acompanyen el club i els seus avantatges exclusius per a les famílies i els jugadors del Barna.</p>
   </section>
 
-  <section class="cards" aria-label="Partners">
-    <article class="card live">
-      <span class="tag">Partner oficial i exclusiu</span>
-      <h2>MOV Centre d'Entrenament</h2>
-      <p>Força i mobilitat en grups reduïts al Poblenou. Avantatges per a les famílies del Barna i tarifes especials per als jugadors i jugadores.</p>
-      <a class="btn" href="mov/">Veure l'oferta de MOV</a>
-    </article>
-    <article class="card">
-      <span class="tag">Vols ser partner?</span>
-      <h2>Col·labora amb el Barna</h2>
-      <p>Si la teva marca vol arribar a les famílies del barri i a la comunitat del club, parlem-ne.</p>
-      <a class="btn ghost" href="mailto:voluntaris@cbgrupbarna.info?subject=Vull%20ser%20partner">Escriu-nos</a>
-      <span class="soon">També per WhatsApp al 698 42 51 53</span>
-    </article>
+  <section class="logos" aria-label="Partners">
+    <a class="logo-card" href="mov/" aria-label="MOV Centre d'Entrenament · Partner oficial i exclusiu">
+      <img src="mov/assets/mov-logo-192.webp" width="160" height="160" alt="MOV Centre d'Entrenament">
+      <span class="name">MOV Centre d'Entrenament</span>
+      <span class="badge">Partner oficial i exclusiu</span>
+    </a>
+    <a class="logo-card add" href="mailto:voluntaris@cbgrupbarna.info?subject=Vull%20ser%20partner">
+      <span class="plus">+</span>
+      <span class="name">Vols ser partner?</span>
+      <span class="badge">Escriu-nos</span>
+    </a>
   </section>
 
   <section class="esp" lang="es">
