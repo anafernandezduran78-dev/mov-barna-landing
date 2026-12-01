@@ -346,3 +346,14 @@ html[lang="ru"] h1,html[lang="ru"] h2,html[lang="ru"] h3{hyphens:auto}
 .map-pin{width:42px;height:42px;color:var(--red)}
 .map-addr{margin:0;font-weight:700}
 .map-note{margin:0;font-size:13px;color:#4F535A;max-width:36ch}
+
+/* Ressenyes (#resena) — estàndard agència 01/12/2026 */
+.review{background:var(--bone)}
+.review-card{max-width:680px;margin:0 auto;text-align:center;background:#fff;border-top:6px solid var(--red);padding:clamp(28px,5vw,48px) clamp(20px,5vw,48px)}
+.review-stars{color:#F5B301;font-size:30px;letter-spacing:6px;line-height:1;margin-bottom:14px}
+.review-p{max-width:52ch;margin:0 auto 24px}
+.review-btn{gap:10px}
+.review-btn .g{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:#fff;color:#4285F4;font:800 16px/1 var(--text)}
+.review-end{margin:6px 0 18px;font-weight:700}
+.review-end a{color:var(--red)}
+.review .small-note{max-width:52ch;margin-left:auto;margin-right:auto}

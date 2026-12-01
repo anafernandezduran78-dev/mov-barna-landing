@@ -77,3 +77,17 @@ window.SF_CONFIG = {
     utm_term:         'utm_term__c'
   }
 };
+
+/* ---------------------------------------------------------------------
+   3 · KPI — medició (estàndard ../../ESTANDAR-RESENAS-KPIS.md)
+   websiteId: el dona Umami Cloud en crear el "website" de la landing.
+   Mentre estigui buit NO s'envia res. Prova: obre la landing amb
+   ?kpi=debug i mira la consola del navegador.
+   Enllaç de ressenya Google (Place ID verificat 01/12/2026):
+   https://search.google.com/local/writereview?placeid=ChIJ_V-d0fKjpBIRScXXsgaOqAQ
+   --------------------------------------------------------------------- */
+window.KPI = {
+  websiteId: '',            // <- PENDENT: crear a cloud.umami.is (Ana)
+  partner: 'mov',
+  partnerHost: 'movbcn.com'
+};

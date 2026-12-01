@@ -287,8 +287,9 @@
   form.addEventListener('submit', function (e) {
     e.preventDefault();
     if ($('#hp-web').value || Date.now() - startedAt < 3000) { showThanks(!SF.enabled); return; }
-    if (!validate()) return;
+    if (!validate()) { window.kpi && window.kpi('form_error'); return; }
     fillHidden();
+    window.kpi && window.kpi('form_enviado', { interes: ($('input[name="x_interes"]:checked') || {}).value || '' });
     if (!SF.enabled) { showThanks(true); return; }
     form.action = SF.action;
     $('#submit-btn').disabled = true; $('#submit-btn').textContent = t('sending');
