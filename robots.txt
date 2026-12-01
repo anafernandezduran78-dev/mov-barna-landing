@@ -1,6 +1,4 @@
 # robots.txt — Landing MOV × CB Grup Barna (ESBORRANY)
-# ATENCIÓ: domini definitiu previst https://partners.cbgrupbarna.info/ (pendent de connectar).
-# Només té efecte a l arrel del domini final.
 # Bots de cerca i d'IA permesos explícitament (GEO).
 
 User-agent: GPTBot
