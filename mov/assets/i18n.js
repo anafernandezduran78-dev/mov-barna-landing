@@ -21,12 +21,12 @@ es: {
   hero_eyebrow: "MOV × CB Grup Barna · Poblenou",
   h1: "Mientras ellos entrenan en el Barna, <em>tú entrenas en MOV</em>",
   hero_sub: "Fuerza y movilidad en grupos reducidos en el Poblenou, con un entrenador que te conoce por tu nombre. Ventajas para las familias y los jugadores y jugadoras del Barna.",
-  cta1: "Reserva tu clase de prueba", cta2: "Escríbenos por WhatsApp",
+  cta1: "Reserva tu clase de prueba", cta2: "Escríbenos por WhatsApp", cta_ig: "Sigue a MOV en Instagram",
   pend: "Según propuesta · pendiente de confirmar condiciones",
   offer_eyebrow: "Ventaja familia Barna",
   offer_h: "¿Qué ofrece MOV a las familias y jugadores del Barna?",
   proposal: "Según propuesta, pendiente de confirmar condiciones",
-  code_lbl: "Tu código", pend_ana: "Pendiente de aprobar por Ana",
+  code_lbl: "Tu código", pend_ana: "Pendiente de aprobar por MOV",
   copy: "Copia el código", use_code: "Úsalo en el formulario",
   sheet_h: "Ficha de la ventaja (9 puntos)",
   ended: "Oferta finalizada — pregunta por la próxima", ended_cta: "Pregúntanos por WhatsApp",
@@ -67,7 +67,7 @@ es: {
   l_company: "Nombre de la empresa",
   l_rel: "Relación con el Barna", o_fam: "Familia (padre, madre o tutor/a)", o_jug: "Jugador/a del club", o_seg: "Seguidor/a", o_cap: "Ninguna",
   minor_hint: "Si el jugador o la jugadora es menor de edad, rellena el formulario la madre, el padre o el tutor/a.",
-  l_code: "Código descuento", code_hint: "Código pendiente de aprobar por Ana.",
+  l_code: "Código descuento", code_hint: "Código pendiente de confirmar con MOV.",
   l_franja: "Franja preferida", o_none: "— Indiferente —", o_mati: "Mañana", o_tarda: "Tarde", o_ds: "Sábado",
   l_call: "¿Quieres que te llamemos?", o_yes: "Sí, llamadme", o_no: "No, mejor por escrito",
   l_msg: "Mensaje", optional: "(opcional)",
@@ -105,7 +105,7 @@ en: {
   hero_eyebrow: "MOV × CB Grup Barna · Poblenou",
   h1: "While they train at Barna, <em>you train at MOV</em>",
   hero_sub: "Strength and mobility in small groups in Poblenou, with a coach who knows your name. Benefits for Barna families and players.",
-  cta1: "Book your trial class", cta2: "Message us on WhatsApp",
+  cta1: "Book your trial class", cta2: "Message us on WhatsApp", cta_ig: "Follow MOV on Instagram",
   pend: "As proposed · terms pending confirmation",
   offer_eyebrow: "Barna family benefit",
   offer_h: "What does MOV offer Barna families and players?",
@@ -189,7 +189,7 @@ fr: {
   hero_eyebrow: "MOV × CB Grup Barna · Poblenou",
   h1: "Pendant qu’ils s’entraînent au Barna, <em>toi, tu t’entraînes chez MOV</em>",
   hero_sub: "Force et mobilité en petits groupes à Poblenou, avec un coach qui te connaît par ton prénom. Des avantages pour les familles et les joueurs et joueuses du Barna.",
-  cta1: "Réserve ton cours d’essai", cta2: "Écris-nous sur WhatsApp",
+  cta1: "Réserve ton cours d’essai", cta2: "Écris-nous sur WhatsApp", cta_ig: "Suis MOV sur Instagram",
   pend: "Selon proposition · conditions à confirmer",
   offer_eyebrow: "Avantage famille Barna",
   offer_h: "Qu’offre MOV aux familles et aux joueurs du Barna ?",
@@ -273,7 +273,7 @@ it: {
   hero_eyebrow: "MOV × CB Grup Barna · Poblenou",
   h1: "Mentre loro si allenano al Barna, <em>tu ti alleni da MOV</em>",
   hero_sub: "Forza e mobilità in piccoli gruppi a Poblenou, con un allenatore che ti conosce per nome. Vantaggi per le famiglie e per i giocatori e le giocatrici del Barna.",
-  cta1: "Prenota la tua lezione di prova", cta2: "Scrivici su WhatsApp",
+  cta1: "Prenota la tua lezione di prova", cta2: "Scrivici su WhatsApp", cta_ig: "Segui MOV su Instagram",
   pend: "Secondo proposta · condizioni da confermare",
   offer_eyebrow: "Vantaggio famiglia Barna",
   offer_h: "Cosa offre MOV alle famiglie e ai giocatori del Barna?",
@@ -357,7 +357,7 @@ ru: {
   hero_eyebrow: "MOV × CB Grup Barna · Poblenou",
   h1: "Пока они тренируются в Barna, <em>ты тренируешься в MOV</em>",
   hero_sub: "Сила и мобильность в небольших группах в Побленоу, с тренером, который знает тебя по имени. Преимущества для семей и игроков Barna.",
-  cta1: "Запишись на пробное занятие", cta2: "Напиши нам в WhatsApp",
+  cta1: "Запишись на пробное занятие", cta2: "Напиши нам в WhatsApp", cta_ig: "Подпишитесь на MOV в Instagram",
   pend: "По предложению · условия ожидают подтверждения",
   offer_eyebrow: "Преимущество для семьи Barna",
   offer_h: "Что MOV предлагает семьям и игрокам Barna?",
@@ -580,7 +580,7 @@ window.FAQ = {
     { q: "Quant costen les classes en grup?", a: "Una classe solta costa 20 € i el pack de 10 classes, 160 €. Els bons mensuals van de 70 € (6 classes) a 135 € (il·limitat)." },
     { q: "Cal ser soci del Barna per entrenar a MOV?", a: "No. MOV és obert a tothom.", p: "L’avantatge Barna és per a famílies i jugadors/es vinculats al club." },
     { q: "MOV ofereix nutrició?", a: "Sí. Té plans de nutrició des de 80 € el primer mes, que es poden combinar amb l’entrenament." },
-    { q: "Com reservo una classe?", a: "Amb el formulari d’aquesta pàgina, per WhatsApp al 698 42 51 53 o des de l’app de MOV." }
+    { q: "Com reservo una classe?", a: "Amb el formulari d’aquesta pàgina, per WhatsApp al 632 12 68 07 o des de l’app de MOV." }
   ],
   es: [
     { q: "¿Qué es MOV Centre d’Entrenament?", a: "Un centro de entrenamiento en el Poblenou (Barcelona) especializado en fuerza y movilidad: clases en grupos reducidos, entrenamiento personal y nutrición. Tiene una valoración de 4,9★ en Google (99 reseñas, noviembre de 2026) y es partner oficial del CB Grup Barna." },
@@ -592,7 +592,7 @@ window.FAQ = {
     { q: "¿Cuánto cuestan las clases en grupo?", a: "Una clase suelta cuesta 20 € y el pack de 10 clases, 160 €. Los bonos mensuales van de 70 € (6 clases) a 135 € (ilimitado)." },
     { q: "¿Hay que ser socio del Barna para entrenar en MOV?", a: "No. MOV está abierto a todo el mundo.", p: "La ventaja Barna es para familias y jugadores/as vinculados al club." },
     { q: "¿MOV ofrece nutrición?", a: "Sí. Tiene planes de nutrición desde 80 € el primer mes, que se pueden combinar con el entrenamiento." },
-    { q: "¿Cómo reservo una clase?", a: "Con el formulario de esta página, por WhatsApp al 698 42 51 53 o desde la app de MOV." }
+    { q: "¿Cómo reservo una clase?", a: "Con el formulario de esta página, por WhatsApp al 632 12 68 07 o desde la app de MOV." }
   ],
   en: [
     { q: "What is MOV Centre d’Entrenament?", a: "A training centre in Poblenou (Barcelona) specialising in strength and mobility: small-group classes, personal training and nutrition. It is rated 4.9★ on Google (99 reviews, November 2026) and is an official partner of CB Grup Barna." },
@@ -604,7 +604,7 @@ window.FAQ = {
     { q: "How much are group classes?", a: "A single class costs €20 and a 10-class pack €160. Monthly passes range from €70 (6 classes) to €135 (unlimited)." },
     { q: "Do I need to be a Barna member to train at MOV?", a: "No. MOV is open to everyone.", p: "The Barna benefit is for families and players linked to the club." },
     { q: "Does MOV offer nutrition?", a: "Yes. Nutrition plans start at €80 for the first month and can be combined with training." },
-    { q: "How do I book a class?", a: "With the form on this page, on WhatsApp at +34 698 42 51 53 or through the MOV app." }
+    { q: "How do I book a class?", a: "With the form on this page, on WhatsApp at +34 632 12 68 07 or through the MOV app." }
   ],
   fr: [
     { q: "Qu’est-ce que MOV Centre d’Entrenament ?", a: "Un centre d’entraînement à Poblenou (Barcelone) spécialisé en force et mobilité : cours en petits groupes, coaching personnel et nutrition. Il est noté 4,9★ sur Google (99 avis, novembre 2026) et est partenaire officiel du CB Grup Barna." },
@@ -616,7 +616,7 @@ window.FAQ = {
     { q: "Combien coûtent les cours collectifs ?", a: "Un cours à l’unité coûte 20 € et le pack de 10 cours 160 €. Les abonnements mensuels vont de 70 € (6 cours) à 135 € (illimité)." },
     { q: "Faut-il être membre du Barna pour s’entraîner chez MOV ?", a: "Non. MOV est ouvert à tous.", p: "L’avantage Barna est réservé aux familles et aux joueurs liés au club." },
     { q: "MOV propose-t-il de la nutrition ?", a: "Oui. Des plans de nutrition dès 80 € le premier mois, combinables avec l’entraînement." },
-    { q: "Comment réserver un cours ?", a: "Avec le formulaire de cette page, sur WhatsApp au +34 698 42 51 53 ou depuis l’appli MOV." }
+    { q: "Comment réserver un cours ?", a: "Avec le formulaire de cette page, sur WhatsApp au +34 632 12 68 07 ou depuis l’appli MOV." }
   ],
   it: [
     { q: "Cos’è MOV Centre d’Entrenament?", a: "Un centro di allenamento a Poblenou (Barcellona) specializzato in forza e mobilità: lezioni in piccoli gruppi, personal training e nutrizione. Ha una valutazione di 4,9★ su Google (99 recensioni, novembre 2026) ed è partner ufficiale del CB Grup Barna." },
@@ -628,7 +628,7 @@ window.FAQ = {
     { q: "Quanto costano le lezioni di gruppo?", a: "Una lezione singola costa 20 € e il pacchetto da 10 lezioni 160 €. Gli abbonamenti mensili vanno da 70 € (6 lezioni) a 135 € (illimitato)." },
     { q: "Bisogna essere soci del Barna per allenarsi da MOV?", a: "No. MOV è aperto a tutti.", p: "Il vantaggio Barna è per famiglie e giocatori legati al club." },
     { q: "MOV offre nutrizione?", a: "Sì. Piani nutrizionali da 80 € il primo mese, abbinabili all’allenamento." },
-    { q: "Come prenoto una lezione?", a: "Con il modulo di questa pagina, su WhatsApp al +34 698 42 51 53 o dall’app di MOV." }
+    { q: "Come prenoto una lezione?", a: "Con il modulo di questa pagina, su WhatsApp al +34 632 12 68 07 o dall’app di MOV." }
   ],
   ru: [
     { q: "Что такое MOV Centre d’Entrenament?", a: "Тренировочный центр в Побленоу (Барселона), специализирующийся на силе и мобильности: занятия в мини-группах, персональные тренировки и питание. Оценка 4,9★ в Google (99 отзывов, ноябрь 2026 г.); официальный партнёр CB Grup Barna." },
@@ -640,6 +640,6 @@ window.FAQ = {
     { q: "Сколько стоят групповые занятия?", a: "Разовое занятие — 20 €, пакет из 10 занятий — 160 €. Месячные абонементы — от 70 € (6 занятий) до 135 € (безлимит)." },
     { q: "Нужно ли быть членом Barna, чтобы тренироваться в MOV?", a: "Нет. MOV открыт для всех.", p: "Преимущество Barna — для семей и игроков, связанных с клубом." },
     { q: "Есть ли в MOV программы питания?", a: "Да. Программы питания от 80 € за первый месяц, их можно совмещать с тренировками." },
-    { q: "Как записаться на занятие?", a: "Через форму на этой странице, в WhatsApp по номеру +34 698 42 51 53 или в приложении MOV." }
+    { q: "Как записаться на занятие?", a: "Через форму на этой странице, в WhatsApp по номеру +34 632 12 68 07 или в приложении MOV." }
   ]
 };
