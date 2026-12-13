@@ -225,8 +225,8 @@ footer{background:var(--bone);border-top:6px solid var(--red);padding:44px 0 90p
 .legal p{margin:0 0 8px;max-width:80ch}
 .credit{margin-top:22px;font:600 12px/1.5 var(--mono);letter-spacing:.04em;color:var(--grey)}
 
-/* --- Floating WA (mobile) --- */
-.fab{position:fixed;left:14px;bottom:14px;z-index:60;width:58px;height:58px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 6px 18px rgba(0,0,0,.22);color:#06331a}
+/* --- Floating WA (always visible, bottom-right) --- */
+.fab{position:fixed;right:14px;bottom:14px;z-index:60;width:58px;height:58px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 6px 18px rgba(0,0,0,.22);color:#06331a}
 .fab svg{width:30px;height:30px}
 
 /* --- Reveal --- */
@@ -260,7 +260,6 @@ footer{background:var(--bone);border-top:6px solid var(--red);padding:44px 0 90p
   .form-grid{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:48px;align-items:start}
   form{padding:32px 30px}
   .contact-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start}
-  .fab{display:none}
   footer{padding-bottom:44px}
 }
 @media (prefers-reduced-motion:reduce){
